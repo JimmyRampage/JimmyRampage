@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  Tras más de 7 años como Ingeniero Civil y Subgerente de Obra, decidí trasladar mi experiencia gestionando proyectos complejos bajo presión hacia el desarrollo de software. Hoy aplico esa misma mentalidad analítica y orientada a procesos para construir sistemas robustos y bien estructurados.
+  Tras más de 7 años como Ingeniero Civil y Subgerente de Obra, decidí trasladar mi experiencia gestionando proyectos complejos hacia el desarrollo de software. Hoy aplico esa misma mentalidad analítica y orientada a procesos para construir sistemas robustos y bien estructurados.
 </p>
 
 <p>
