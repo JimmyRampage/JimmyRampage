@@ -15,16 +15,18 @@
 </p>
 
 <p>
-  Soy un desarrollador de software con un trasfondo único: trabajé durante más de 7 años como Ingeniero Civil y Subgerente de Obra. Esa etapa me dio la disciplina, la visión de procesos y la madurez para gestionar proyectos bajo presión, competencias que hoy traslado directamente al desarrollo de software limpio, escalable y bien estructurado.
+  Tras más de 7 años como Ingeniero Civil y Subgerente de Obra, decidí trasladar mi experiencia gestionando proyectos complejos bajo presión hacia el desarrollo de software. Hoy aplico esa misma mentalidad analítica y orientada a procesos para construir sistemas robustos y bien estructurados.
+</p>
 
-  Me considero un perfil curioso y analítico. Mis mayores activos son **saber escuchar, dejarme guiar por los que más saben y una absoluta pasión por el aprendizaje continuo.**
+<p>
+  No me conformo con que el código "funcione"; busco entender el <em>porqué</em> de cada solución. Mis mayores fortalezas son <strong>saber escuchar, aprender de quienes tienen más recorrido y mantener una curiosidad constante.</strong>
 </p>
 
 ### 💻 En lo que estoy metido ahora mismo:
 
-* 🧠 **IA y Datos:** Colaboré con la UNED curando y estructurando *datasets* complejos para optimizar el entrenamiento de modelos de Inteligencia Artificial y Procesamiento del Lenguaje Natural (PLN).
-* ⚙️ **Evolución continua:** Estudiando de forma autodidacta arquitecturas orientadas a microservicios y patrones de resiliencia con Spring Boot.
-* 🏗️ **Filosofía de código:** Enfocado en las buenas prácticas, la seguridad (Spring Security) y la documentación clara de APIs (OpenAPI/Swagger).
+- 🏢 **Proyecto Freelance en curso:** Responsable del desarrollo Backend (con participación en el diseño de interfaz) de un sistema privado de gestión inmobiliaria, organizado mediante *Package by Feature* para mantener el dominio desacoplado y escalable.
+- ☕ **Ecosistema Java & Spring Boot:** Perfeccionando mis bases en arquitectura de software, seguridad (Spring Security), diseño de APIs RESTful y buenas prácticas de desarrollo.
+- 📐 **Mentalidad de Ingeniería:** Enfocado en la calidad del código, la escalabilidad y la toma de decisiones técnicas fundamentadas.
 
 <!-- Stack Tecnológico -->
 
